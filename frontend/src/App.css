@@ -1,0 +1,159 @@
+/* General layout */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f9fa;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 250vh;
+}
+
+nav {
+  background-color: #282c34;
+  padding: 10px 16px;
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+nav a:hover {
+  color: #61dafb;
+}
+
+
+
+/* Forms (login/register) */
+.form-container {
+  max-width: 500px;
+  margin: auto; /* center vertically and horizontally */
+  margin-top: 150px;
+  background-color: white;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Ensure padding/border are included in width calculations so inputs and buttons align */
+.form-container,
+.form-container * {
+  box-sizing: border-box;
+}
+
+.form-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+form input,
+form button {
+  width: 100%;
+}
+
+.remember-row {
+  display: none;
+}
+
+form input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+
+
+
+form button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+
+form button:hover {
+  background-color: #0056b3;
+}
+
+/* Style the small link buttons under forms to look like secondary buttons */
+.link-button {
+  display: inline-block;
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  background-color: transparent;
+  color: #007bff;
+  text-decoration: none;
+  border: 1px solid transparent;
+  font-size: 14px;
+}
+
+.link-button:hover {
+  background-color: rgba(0, 123, 255, 0.08);
+  color: #0056b3;
+}
+
+/* Profile container */
+.profile-container {
+  max-width: 500px;
+  margin: auto;
+  margin-top: 150px;
+  background-color: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.profile-container p {
+  font-size: 16px;
+  margin: 10px 0;
+}
+
+/* Logout button style - similar to form button but danger variant */
+.logout-button {
+  display: inline-block;
+  width: 55%;
+  background-color: #dc3545; /* bootstrap danger */
+  color: white;
+  border: none;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+.logout-button:hover {
+  background-color: #b02a37;
+}
+
+/* Chat link styled as a primary button */
+.chat-button {
+  display: inline-block;
+  width: 50%;
+  background-color: #007bff;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 16px;
+  margin-bottom: 12px;
+  transition: background-color 0.3s ease;
+}
+.chat-button:hover {
+  background-color: #0056b3;
+}
